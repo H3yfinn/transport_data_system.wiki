@@ -1,11 +1,15 @@
-The below are a set of data sources:
+# The below are a set of data sources:
 
-Large datasets I already have been using:
+##  Large datasets I already have been using:
+
 [ATO (Asian Transport Outlook) Dataset](https://asiantransportoutlook.com/) – large dataset for Asia + Oceania. Gathered from lots of individual sources.
+
 [APERC EGEDA Database](https://www.egeda.ewg.apec.org/egeda/database_info/index.html) – energy use for all fuel types but only the total energy use in each economys transport sector. Gathered from each economy’s government.
 
-Smaller datasets i havent implemented yet:
-Data for multiple countries: 
+## Smaller datasets i havent implemented yet:
+
+### Data for multiple countries: 
+
 stock https://www.oica.net/category/vehicles-in-use/ sales: https://www.oica.net/category/sales-statistics/ and from here https://data.adb.org/dataset/asian-transport-outlook-database 
 
 Japan: New regs from here https://jamaserv.jama.or.jp/newdb/eng/index.html and here https://www.jaia-jp.org/english-stat/?y=2020&c=stat1 stock data from here https://www.jama.org/wp-content/uploads/2020/08/mvs2020.pdf 
