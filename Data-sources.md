@@ -17,6 +17,9 @@ Oak ridge lab https://tedb.ornl.gov/data/
 international road federation: https://irfnet.ch/ 
 > they have data for a large amount of countries (probably all APERC), and their data includes registrations, energy consumption, emissions and fuel prices. Havent looked into accuracy.
 
+transport Knowledge base (TraKB) https://tcc-gsr.com/data/transport-knowledge-base-trakb/ 
+> cant really tell whats in here (about to log off) but it seems big!
+
 ## Smaller datasets i havent implemented yet:
 
 ### Data for multiple countries: 
