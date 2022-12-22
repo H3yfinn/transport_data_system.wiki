@@ -6,6 +6,11 @@
 
 [APERC EGEDA Database](https://www.egeda.ewg.apec.org/egeda/database_info/index.html) – energy use for all fuel types but only the total energy use in each economys transport sector. Gathered from each economy’s government.
 
+##Large datasets I havent implemented yet
+
+international road federation: https://irfnet.ch/ 
+- they have data for a large amount of countries (probably all APERC), and their data includes registrations, energy consumption, emissions and fuel prices. Havent looked into accuracy.
+
 ## Smaller datasets i havent implemented yet:
 
 ### Data for multiple countries: 
