@@ -57,10 +57,9 @@ Additional truck data: https://cms.bts.gov/content/truck-profile
 Chilean travel survey http://www.sectra.gob.cl/encuestas_movilidad/encuestas_movilidad.htm
  - it would be difficult to aggregate this data so i am hoping someone ahs already done it, otherwise, as long as its useful data then i'd be happy to do it for iTEM
 
-
-
-
-
+https://www.iea.org/data-and-statistics/data-tools/global-fuel-economy-initiative-2021-data-explorer
+There are many different datapoints in here but they cannot be all downloaded at once. Maybe that data is available somehwere else.
+Datapoints especially include: data for more than just IEA<>APEC economies > where that data covers powertrain energy use and powertrain energy use by mode. plus other measures.
 
 
 
