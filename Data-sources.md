@@ -17,7 +17,7 @@ Oak ridge lab https://tedb.ornl.gov/data/
 international road federation: https://irfnet.ch/ 
 > they have data for a large amount of countries (probably all APERC), and their data includes registrations, energy consumption, emissions and fuel prices. Havent looked into accuracy.
 
-## Smaller datasets i havent implemented yet:
+## Smaller datasets:
 
 ### Data for multiple countries: 
 
