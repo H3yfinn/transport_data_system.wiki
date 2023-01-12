@@ -18,7 +18,7 @@ In the automatic method we will use the following rules in an order of priority 
 ### 4_interpolate_missing_values.py
 This will intepolate missing values in the data when the missing value is between two values. There is an option for the user to pick the inteprolation method eg. spline and what order spline it is. The manual method will alsso show the user what the intpoaltion will look like. The method will record in the dataframe that the datapoint was interpolated.
 
-##analysis_code/
+## analysis_code/
 ### communicate_whole_dataset_details.py
 This script will go through the dataset we have aggregated in 1_aggregate_cleaned_datasets.py and communicate the details of the dataset and datasets within it to the user.
 It will use the categories in the columns, like the datset column, to specify useful information so that the user can quickly identify what is in the dataset and what is not. This is in a style that can also be repurposed to be used in the documentation of the dataset.
