@@ -6,6 +6,8 @@
 
 [APERC EGEDA Database](https://www.egeda.ewg.apec.org/egeda/database_info/index.html) – energy use for all fuel types but only the total energy use in each economys transport sector. Gathered from each economy’s government.
 
+[iTEM dataset](https://zenodo.org/record/4121180#.Y7-tKHYzaCg) - publicly available open source dataset created by transport energy experts for transport energy experts!
+
 ## Large datasets I havent implemented yet (may or may not in future)
 
 https://www.globalfueleconomy.org/
