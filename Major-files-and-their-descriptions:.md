@@ -24,8 +24,11 @@ This script will go through the dataset we have aggregated in 1_aggregate_cleane
 It will use the categories in the columns, like the datset column, to specify useful information so that the user can quickly identify what is in the dataset and what is not. This is in a style that can also be repurposed to be used in the documentation of the dataset.
 We can also use this script to identify any problems with the dataset, like missing data, or data that is in a category that we werent expecting to see in the dataset. This would be done with a sense check of the outputs by the user.
 
-### plot_data_coverage.py
-Use this to plot a graph showing what datappoints are available from what datasets forevery datapoint in the transport datasystem. The charts are split into many based on the datas transport type and measure. 
+### plot_whole_dataset_coverage.py
+Use this to plot a graph showing what datappoints are available from what datasets for every datapoint in the transport datasystem. The charts are split into many based on the data's transport type and measure. 
 
 ### plot_finalised_data.py
-Use this to plot a similar plot to 'plot_data_coverage' but it only plots the data that was finalised in 3_select_best_data.py. So it gives the user an idea of what data has been selected as the 'best data' from the data system
+Use this to plot line graphs with value on the y axis and date on the x axis. These will show the time series for all the different possible time series in the final data that was selected and, if the user chooses, interpolated. On each graph could be a number of time series lines (or singular values if there is only one for that time series) for that graphs economy, measure and transport type. The time series line will have markers at each different datapoint to indicate what dataset teh value is from
+
+### plot_finalised_dataset_coverage.py
+Use this to plot a similar plot to 'plot_data_coverage' but it only plots the data that was finalised in 3_select_best_data.py or 4_interpolate...(based on what the user chooses). So it gives the user an idea of what data has been selected as the 'best data' from the data system as well as what datapoints are still missing. 
