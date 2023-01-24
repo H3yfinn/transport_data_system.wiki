@@ -21,6 +21,8 @@ international road federation: https://irfnet.ch/
 
 ## Smaller datasets:
 
+IEA EV data explorer: https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer
+
 ### Data for multiple countries: 
 
 stock https://www.oica.net/category/vehicles-in-use/ sales: https://www.oica.net/category/sales-statistics/ and from here https://data.adb.org/dataset/asian-transport-outlook-database 
