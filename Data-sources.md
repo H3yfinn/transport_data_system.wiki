@@ -65,8 +65,7 @@ https://www.iea.org/data-and-statistics/data-tools/global-fuel-economy-initiativ
 There are many different datapoints in here but they cannot be all downloaded at once. Maybe that data is available somehwere else.
 Datapoints especially include: data for more than just IEA<>APEC economies > where that data covers powertrain energy use and powertrain energy use by mode. plus other measures.
 
-
-
+Occupancy rates (bit of a challenge) https://www.eea.europa.eu/data-and-maps/indicators/occupancy-rates-of-passenger-vehicles/occupancy-rates-of-passenger-vehicles
 
 
 
